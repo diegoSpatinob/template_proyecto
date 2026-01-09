@@ -1,6 +1,6 @@
-# Archico para generar el archivo docker del frontend
+# Archivo para generar el archivo docker del frontend
 FROM node:22-alpine
-WORKDIR /app,
+WORKDIR /app
 COPY package*.json ./
 RUN npm install
 COPY . .
